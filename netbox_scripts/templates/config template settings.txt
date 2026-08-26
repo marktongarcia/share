@@ -1,0 +1,11 @@
+Name: bootstrap_iosxe
+Description: Device Onboarding bootstrap configuration for iosxe.
+
+MIME type: text/plain
+environment parameters:
+{"undefined": "jinja2.StrictUndefined", "trim_blocks": true, "lstrip_blocks": true, "keep_trailing_newline": true}
+
+as attachment: true
+
+file extension: cfg
+
